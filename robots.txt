@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brandverseworldwide.com/sitemap.xml
